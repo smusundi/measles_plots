@@ -1,3 +1,4 @@
 # measles plots
 
-This repository contains plots written in R for generating a bayesian tree and amino acid plot
+This repository contains plots and datasets used to analyze whole genome sequencing data generated from measles samples. 
+The script is  written in R and is used to generate a maximum clade credibility tree and an amino acid plot showing mutations identified between two kenyan genomes. 
